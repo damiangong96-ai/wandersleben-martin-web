@@ -793,6 +793,12 @@ body.menu-open #wm-site .mega-aside{opacity:1;transform:none;transition:opacity 
 @media (prefers-reduced-transparency:reduce){
   #wm-site .navbar.scrolled{background:var(--brown);backdrop-filter:none;-webkit-backdrop-filter:none}
 }
+
+/* blog: 4 artículos */
+#wm-site .blog-list{grid-template-columns:repeat(4,minmax(0,1fr))}
+#wm-site .blog-card .h6{text-wrap:balance}
+@media (max-width:1100px){#wm-site .blog-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){#wm-site .blog-list{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -1050,7 +1056,7 @@ document.addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='
         </div>
       </article>
       <article class="area-card">
-        <div class="img-wrap" data-io><img src="assets/img/espacio-sala.webp" alt="Sala de reuniones del despacho" loading="lazy"><div class="img-overlay"><div class="overlay-block"></div></div></div>
+        <div class="img-wrap tint" data-io><img src="https://images.unsplash.com/photo-1642043175009-5997b3a078d8?auto=format&fit=crop&w=1000&q=75" data-fb="assets/img/blog2.webp" alt="Calculadora y bolígrafos sobre documentos fiscales" loading="lazy"><div class="img-overlay"><div class="overlay-block"></div></div></div>
         <div class="area-inner">
           <img class="mono-bg" src="assets/img/mono-brown.png" alt="">
           <div class="area-cat"><span class="tag-text">7/</span><span class="tag-text">Fiscal</span></div>
@@ -1081,7 +1087,7 @@ document.addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='
       <img class="mono-bg" src="assets/img/mono-beige.png" alt="">
       <div>
         <h3 class="h5">¿Ninguno de los servicios encaja con lo que buscas?</h3>
-        <p class="body-m">Preparamos un encargo a medida, con el alcance y los honorarios definidos desde el principio.</p>
+        <p class="body-m">Analizamos tu caso y preparamos un encargo a medida.</p>
       </div>
       <div><a href="#contacto" class="button"><span class="btn-roll"><span>Cuéntanos tu caso</span><span aria-hidden="true">Cuéntanos tu caso</span></span><span class="btn-arrow"><svg><use href="#arr"/></svg><svg><use href="#arr"/></svg></span></a></div>
     </div>
@@ -1187,27 +1193,34 @@ document.addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='
         <div class="tag-wrap reveal"><span class="tag-dot"></span><span class="tag-text">Blog</span></div>
         <h2 class="sub-title" data-words>Actualidad <span class="sub-span">jurídica</span></h2>
       </div>
-      <div class="reveal"><a href="#" class="button dark"><span class="btn-roll"><span>Ver todos los artículos</span><span aria-hidden="true">Ver todos los artículos</span></span><span class="btn-arrow"><svg><use href="#arr"/></svg><svg><use href="#arr"/></svg></span></a></div>
+      <div class="reveal"><a href="blog/es/" class="button dark"><span class="btn-roll"><span>Ver todos los artículos</span><span aria-hidden="true">Ver todos los artículos</span></span><span class="btn-arrow"><svg><use href="#arr"/></svg><svg><use href="#arr"/></svg></span></a></div>
     </div>
     <div class="blog-list">
-      <a class="blog-card reveal" href="#">
-        <div class="img-wrap tint" data-io><img src="https://images.pexels.com/photos/28449020/pexels-photo-28449020.jpeg?auto=compress&cs=tinysrgb&w=1000" data-fb="assets/img/blog1.webp" alt="" loading="lazy"><div class="img-overlay"><div class="overlay-block"></div></div></div>
+      <a class="blog-card reveal" href="blog/es/evaluacion-impacto-ambiental-baleares.html">
+        <div class="img-wrap tint" data-io><img src="https://images.unsplash.com/photo-1608303588026-884930af2559?auto=format&fit=crop&w=1000&q=75" data-fb="assets/img/blog1.webp" alt="Revisión de planos de un proyecto sobre una mesa" loading="lazy"><div class="img-overlay"><div class="overlay-block"></div></div></div>
         <div class="blog-content">
-          <div><h3 class="h6">Qué revisar antes de invertir en un inmueble</h3><div class="blog-meta"><span class="cat">Inmobiliario</span><span>20 oct 2026</span></div></div>
+          <div><h3 class="h6">Evaluación de impacto ambiental en Baleares: qué proyectos la necesitan</h3><div class="blog-meta"><span class="cat">Urbanismo y medio ambiente</span><span>9 dic 2026</span></div></div>
           <span class="arrow-button"><svg><use href="#arr"/></svg><svg><use href="#arr"/></svg></span>
         </div>
       </a>
-      <a class="blog-card reveal" href="#" style="transition-delay:.1s">
-        <div class="img-wrap tint" data-io><img src="https://images.pexels.com/photos/6424584/pexels-photo-6424584.jpeg?auto=compress&cs=tinysrgb&w=1000" data-fb="assets/img/blog2.webp" alt="" loading="lazy"><div class="img-overlay"><div class="overlay-block"></div></div></div>
+      <a class="blog-card reveal" href="blog/es/contrato-de-arras.html" style="transition-delay:.1s">
+        <div class="img-wrap tint" data-io><img src="https://images.unsplash.com/photo-1722487631997-cf1e0f92c2c4?auto=format&fit=crop&w=1000&q=75" data-fb="assets/img/blog1.webp" alt="Mano sosteniendo las llaves de una vivienda" loading="lazy"><div class="img-overlay"><div class="overlay-block"></div></div></div>
         <div class="blog-content">
-          <div><h3 class="h6">Contratos SaaS: las cláusulas que protegen tu software</h3><div class="blog-meta"><span class="cat">Tecnológico</span><span>13 oct 2026</span></div></div>
+          <div><h3 class="h6">Contrato de arras: tipos y qué pasa si alguien se echa atrás</h3><div class="blog-meta"><span class="cat">Inmobiliario</span><span>2 dic 2026</span></div></div>
           <span class="arrow-button"><svg><use href="#arr"/></svg><svg><use href="#arr"/></svg></span>
         </div>
       </a>
-      <a class="blog-card reveal" href="#" style="transition-delay:.2s">
-        <div class="img-wrap tint" data-io><img src="https://images.pexels.com/photos/29726512/pexels-photo-29726512.jpeg?auto=compress&cs=tinysrgb&w=1000" data-fb="assets/img/blog3.webp" alt="" loading="lazy"><div class="img-overlay"><div class="overlay-block"></div></div></div>
+      <a class="blog-card reveal" href="blog/es/registro-de-marca-en-espana.html" style="transition-delay:.2s">
+        <div class="img-wrap tint" data-io><img src="https://images.unsplash.com/photo-1513321383621-cbadb449670f?auto=format&fit=crop&w=1000&q=75" data-fb="assets/img/blog3.webp" alt="Papelería de marca en tonos kraft y marrón" loading="lazy"><div class="img-overlay"><div class="overlay-block"></div></div></div>
         <div class="blog-content">
-          <div><h3 class="h6">Arras: lo que conviene saber antes de firmar tu primera casa</h3><div class="blog-meta"><span class="cat">Primera vivienda</span><span>6 oct 2026</span></div></div>
+          <div><h3 class="h6">Registro de marca: cuándo registrarla y qué protección te da</h3><div class="blog-meta"><span class="cat">Propiedad industrial</span><span>25 nov 2026</span></div></div>
+          <span class="arrow-button"><svg><use href="#arr"/></svg><svg><use href="#arr"/></svg></span>
+        </div>
+      </a>
+      <a class="blog-card reveal" href="blog/es/contrato-saas.html" style="transition-delay:.3s">
+        <div class="img-wrap tint" data-io><img src="https://images.unsplash.com/photo-1516387938699-a93567ec168e?auto=format&fit=crop&w=1000&q=75" data-fb="assets/img/blog2.webp" alt="Manos escribiendo en un ordenador portátil" loading="lazy"><div class="img-overlay"><div class="overlay-block"></div></div></div>
+        <div class="blog-content">
+          <div><h3 class="h6">Contrato SaaS: qué es y cuál es su marco jurídico</h3><div class="blog-meta"><span class="cat">Tecnológico</span><span>18 nov 2026</span></div></div>
           <span class="arrow-button"><svg><use href="#arr"/></svg><svg><use href="#arr"/></svg></span>
         </div>
       </a>
