@@ -796,7 +796,10 @@ body.menu-open #wm-site .mega-aside{opacity:1;transform:none;transition:opacity 
 
 /* blog: 4 artículos */
 #wm-site .blog-list{grid-template-columns:repeat(4,minmax(0,1fr))}
-#wm-site .blog-card .h6{text-wrap:balance}
+#wm-site .blog-card .h6{text-wrap:balance;grid-column:1/-1;margin:0;align-self:start}
+#wm-site .blog-card .blog-content{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:1fr auto;gap:24px 12px;flex:1;align-items:end}
+#wm-site .blog-card .blog-content>div{display:contents}
+#wm-site .blog-card .blog-meta{flex-direction:column;gap:2px;font-size:13px}
 @media (max-width:1100px){#wm-site .blog-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){#wm-site .blog-list{grid-template-columns:1fr}}
 </style>
