@@ -806,6 +806,13 @@ body.menu-open #wm-site .mega-aside{opacity:1;transform:none;transition:opacity 
 /* menú: foto vertical del cuadro */
 #wm-site .mega-img{aspect-ratio:4/5;height:min(calc(100vh - 220px),620px);width:auto;max-width:100%;align-self:flex-end}
 #wm-site .mega-img img{object-position:50% 20%!important}
+
+/* menú: cabe en cualquier alto de pantalla y, si no, se desplaza */
+#wm-site .mega{overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+#wm-site .mega-wrap{min-height:100vh;min-height:100dvh;padding-top:clamp(92px,13vh,128px);padding-bottom:clamp(24px,5vh,48px);gap:clamp(32px,4vw,56px)}
+#wm-site .nav-item{padding:clamp(6px,1.3vh,14px) 0}
+#wm-site .nav-item-text{font-size:clamp(30px,min(5vw,7vh),64px)}
+#wm-site .mega-img{height:clamp(260px,calc(100vh - 230px),620px);height:clamp(260px,calc(100dvh - 230px),620px)}
 </style>
 </head>
 <body>
@@ -851,6 +858,7 @@ document.addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='
         <a class="menu-link" href="#nosotras"><span>Nosotras</span><span aria-hidden="true">Nosotras</span></a>
         <a class="menu-link" href="#areas"><span>Áreas</span><span aria-hidden="true">Áreas</span></a>
         <a class="menu-link" href="#servicios"><span>Servicios</span><span aria-hidden="true">Servicios</span></a>
+        <a class="menu-link" href="blog/es/"><span>Actualidad</span><span aria-hidden="true">Actualidad</span></a>
         <a class="menu-link" href="#contacto"><span>Contacto</span><span aria-hidden="true">Contacto</span></a>
       </nav>
       <div class="lang" aria-label="Idioma">
@@ -868,7 +876,7 @@ document.addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='
       <a class="nav-item" href="#nosotras" style="--i:1"><span class="nav-dot"></span><span class="nav-item-text"><span class="wm"><span>Sobre nosotras</span></span></span></a>
       <a class="nav-item" href="#areas" style="--i:2"><span class="nav-dot"></span><span class="nav-item-text"><span class="wm"><span>Áreas de práctica</span></span></span></a>
       <a class="nav-item" href="#servicios" style="--i:3"><span class="nav-dot"></span><span class="nav-item-text"><span class="wm"><span>Servicios</span></span></span></a>
-      <a class="nav-item" href="#actualidad" style="--i:4"><span class="nav-dot"></span><span class="nav-item-text"><span class="wm"><span>Actualidad</span></span></span></a>
+      <a class="nav-item" href="blog/es/" style="--i:4"><span class="nav-dot"></span><span class="nav-item-text"><span class="wm"><span>Actualidad</span></span></span></a>
       <a class="nav-item" href="#contacto" style="--i:5"><span class="nav-dot"></span><span class="nav-item-text"><span class="wm"><span>Contacto</span></span></span></a>
     </nav>
     <div class="mega-aside">
@@ -1260,6 +1268,7 @@ document.addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='
           <li><a href="#enfoque"><span>Cómo trabajamos</span><span aria-hidden="true">Cómo trabajamos</span></a></li>
           <li><a href="#areas"><span>Áreas</span><span aria-hidden="true">Áreas</span></a></li>
           <li><a href="#servicios"><span>Servicios</span><span aria-hidden="true">Servicios</span></a></li>
+          <li><a href="blog/es/"><span>Actualidad</span><span aria-hidden="true">Actualidad</span></a></li>
         </ul></div>
         <div class="footer-col"><h3>Contacto</h3><ul>
           <li class="addr" style="color:var(--on-dark);margin-top:0">Irene Marcos Martín</li>

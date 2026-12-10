@@ -161,3 +161,11 @@ img{display:block;max-width:100%}
   .load,.reveal{animation:none;opacity:1;transform:none;transition:opacity .2s ease}
   html{scroll-behavior:auto}
 }
+
+/* top bar links */
+.bar-links{display:flex;gap:26px;font-size:15px}
+.bar-links a{color:var(--on-dark-2);transition:color .25s ease;position:relative}
+.bar-links a[aria-current]{color:var(--on-dark)}
+.bar-links a[aria-current]::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1px;background:var(--sand)}
+@media (hover:hover){.bar-links a:hover{color:var(--on-dark)}}
+@media (max-width:1100px){.bar-links{display:none}}
